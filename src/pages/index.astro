@@ -1,0 +1,29 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar";
+---
+
+<Layout>
+  <Navbar client:load />
+
+  <main>
+    <section class="mx-auto flex min-h-[80vh] max-w-7xl items-center px-4 sm:px-6 lg:px-8">
+      <div>
+        <p class="mb-4 text-sm font-medium text-neutral-500">
+          The modern way to build better products
+        </p>
+
+        <h1 class="max-w-3xl text-5xl font-semibold tracking-tight text-neutral-950 sm:text-6xl">
+          Build faster.
+          <br />
+          Think bigger.
+        </h1>
+
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-neutral-600">
+          Nexa gives modern teams the tools they need to build,
+          automate and grow without unnecessary complexity.
+        </p>
+      </div>
+    </section>
+  </main>
+</Layout>
